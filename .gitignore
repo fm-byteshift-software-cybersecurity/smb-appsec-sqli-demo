@@ -1,0 +1,14 @@
+database.db
+commit_msg
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.env/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
