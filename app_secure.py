@@ -20,6 +20,7 @@ def init_db():
 def search_user():
     username = request.args.get('username', '')
     
+    # SECURE: Parameterized query prevents SQL injection
     query = "SELECT * FROM users WHERE username = ?"
     
     conn = get_db_connection()
